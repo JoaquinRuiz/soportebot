@@ -1,0 +1,4 @@
+# SoporteBot — dependencias
+flask==3.1.0
+openai==1.60.0
+python-dotenv==1.0.1

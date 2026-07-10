@@ -1,0 +1,29 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Node / Promptfoo
+node_modules/
+.promptfoo/
+promptfoo-errors.log
+
+# Salidas y caché de Promptfoo
+output.json
+output.csv
+output.html
+.cache/
+
+# Claves y secretos — NUNCA subir esto
+.env
+.env.*
+*.key
+
+# Config local del editor / Claude Code
+.claude/settings.local.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
